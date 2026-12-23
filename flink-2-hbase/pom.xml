@@ -15,7 +15,7 @@
              (string keyBy, timeWindow, TimeCharacteristic) and Flink 2 is a rewrite. -->
         <flink.version>1.18.1</flink.version>
         <flink.kafka.connector.version>3.2.0-1.18</flink.kafka.connector.version>
-        <kafka.version>3.9.2</kafka.version>
+        <kafka.version>4.2.2</kafka.version>
         <hbase.version>2.6.7</hbase.version>
         <jedis.version>5.2.0</jedis.version>
         <slf4j.version>1.7.36</slf4j.version>
