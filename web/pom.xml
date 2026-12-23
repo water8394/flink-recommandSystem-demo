@@ -24,7 +24,7 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <java.version>11</java.version>
         <docker.image.prefix>springboot</docker.image.prefix>
-        <kafka.version>3.9.2</kafka.version>
+        <kafka.version>4.2.2</kafka.version>
     </properties>
 
     <dependencies>
